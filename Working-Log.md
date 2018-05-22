@@ -7,4 +7,4 @@
 - root_chain/deployを動くようにする
     - compile_allを動くようにする
         - compile_standardを動くようにする
-            - jsonデータをコンパイルできるようにする
+            - __done__ jsonデータをコンパイルできるようにする
