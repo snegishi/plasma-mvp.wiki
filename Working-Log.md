@@ -1,10 +1,4 @@
 
-# fixed_merkleを動くようにする
-1. 
-
-- __done__ [API document](...)を読んで1行にまとめる
-    - __done__ [BについてのDesign document](...) 再読必要なし
-        - __important__ [configの方法](...) あとでここのセキュリティ項目を見る
-- [deploy document](...)
-    - __here__ [OAuthについて](...)
-    - [DIについて](...)
+- fixed merkleを動くようにする
+    - structをnewする時、どのように値を渡せばよいか調べる
+    - どのように"\x00"*32の部分が生成されるかを確認する
