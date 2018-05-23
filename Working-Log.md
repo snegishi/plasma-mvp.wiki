@@ -9,3 +9,5 @@
     - compile_allを動くようにする
         - compile_standardを動くようにする
             - __done__ jsonデータをコンパイルできるようにする
+- child_chain/transactionを動くようにする
+    - Rustにおいて、rlp.sedesに相当するものを探す
