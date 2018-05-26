@@ -6,10 +6,10 @@
     - ethereumのutils.ecsignに相当するRustのライブラリを探す
 - root_chain/deployを動くようにする
     - __done__ Rustにおいて、realpath(__file__)に相当するものを探す
-    - Rustで、ethereum/tools/testerに相当するものを探す
     - compile_allを動くようにする
         - compile_standardを動くようにする
             - __done__ jsonデータをコンパイルできるようにする
 - child_chain/transactionを動くようにする
+    - Rustで、ethereum/tools/testerに相当するものを探す
     - __done__ Rustにおいて、rlp.sedesに相当するものを探す
         - __done__ rlp.sedesを理解する
