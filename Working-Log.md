@@ -13,3 +13,5 @@
     - Rustで、ethereum/tools/testerに相当するものを探す
     - __done__ Rustにおいて、rlp.sedesに相当するものを探す
         - __done__ rlp.sedesを理解する
+- child_chain/blockを動作させる
+    - rlp.encodeの使い方を理解する（特に、第２引数）
