@@ -15,3 +15,4 @@
         - __done__ rlp.sedesを理解する
 - child_chain/blockを動作させる
     - rlp.encodeの使い方を理解する（特に、第２引数）
+      https://github.com/paritytech/parity/blob/master/util/rlp/src/lib.rs
