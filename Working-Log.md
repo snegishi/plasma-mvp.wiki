@@ -4,6 +4,7 @@
     - どのように"\x00"*32の部分が生成されるかを確認する
 - utils/utilsを動くようにする
     - ethereumのutils.ecsignに相当するRustのライブラリを探す
+      https://github.com/ethereum/pyethereum
 - root_chain/deployを動くようにする
     - __done__ Rustにおいて、realpath(__file__)に相当するものを探す
     - compile_allを動くようにする
