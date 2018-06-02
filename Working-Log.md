@@ -1,7 +1,7 @@
 
 - fixed merkleを動くようにする
     - structをnewする時、どのように値を渡せばよいか調べる
-    - どのように"\x00"*32の部分が生成されるかを確認する
+    - デフォルト値"\x00"*32の部分が、実際にはどのような関数を通して生成される値なのかを確認する
 - utils/utilsを動くようにする
     - ethereumのutils.ecsignに相当するRustのライブラリを探す
       https://github.com/ethereum/pyethereum
