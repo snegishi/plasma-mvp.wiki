@@ -5,6 +5,7 @@
 - utils/utilsを動くようにする
     - ethereumのutils.ecsignに相当するRustのライブラリを探す
       https://github.com/ethereum/pyethereum
+        - v, r, s of signatureの意味
 - root_chain/deployを動くようにする
     - __done__ Rustにおいて、realpath(__file__)に相当するものを探す
     - compile_allを動くようにする
