@@ -6,6 +6,7 @@
     - ethereumのutils.ecsignに相当するRustのライブラリを探す
       https://github.com/ethereum/pyethereum
         - v, r, s of signatureの意味
+          https://ethereum.stackexchange.com/questions/15766/what-does-v-r-s-in-eth-gettransactionbyhash-mean
 - root_chain/deployを動くようにする
     - __done__ Rustにおいて、realpath(__file__)に相当するものを探す
     - compile_allを動くようにする
